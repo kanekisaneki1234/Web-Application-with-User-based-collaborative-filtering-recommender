@@ -1,0 +1,22 @@
+{
+  "name": "anime-recommendation-website",
+  "version": "1.0.0",
+  "description": "Anime website with user-based collaborative filtering recommendations",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\" \"npm run recommender\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "recommender": "cd recommender && python api.py",
+    "setup": "npm run setup:backend && npm run setup:frontend && npm run setup:recommender && npm run setup:db",
+    "setup:backend": "cd backend && npm install",
+    "setup:frontend": "cd frontend && npm install",
+    "setup:recommender": "cd recommender && pip install -r requirements.txt",
+    "setup:db": "cd database && node init.js"
+  },
+  "keywords": ["anime", "recommendation", "collaborative-filtering", "nextjs", "express"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

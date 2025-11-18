@@ -1,0 +1,12 @@
+{
+  "name": "anime-database",
+  "version": "1.0.0",
+  "description": "Database initialization for anime recommendation system",
+  "scripts": {
+    "init": "node init.js"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.7",
+    "bcrypt": "^5.1.1"
+  }
+}

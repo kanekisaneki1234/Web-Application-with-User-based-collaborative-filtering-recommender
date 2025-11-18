@@ -1,0 +1,115 @@
+{
+  "anime": [
+    {
+      "title": "Attack on Titan",
+      "slug": "attack-on-titan",
+      "image_url": "https://cdn.myanimelist.net/images/anime/10/47347.jpg",
+      "genres": "Action,Drama,Fantasy,Mystery",
+      "description": "Centuries ago, mankind was slaughtered to near extinction by monstrous humanoid creatures called Titans. These Titans forced humans to hide in fear behind enormous concentric walls. What makes these giants truly terrifying is that their taste for human flesh is not born out of hunger but what appears to be out of pleasure.",
+      "release_date": "2013-04-07"
+    },
+    {
+      "title": "Death Note",
+      "slug": "death-note",
+      "image_url": "https://cdn.myanimelist.net/images/anime/9/9453.jpg",
+      "genres": "Mystery,Psychological,Supernatural,Thriller",
+      "description": "A brilliant student named Light Yagami stumbles upon a supernatural notebook that grants him the power to kill anyone whose name he writes in it. Intoxicated with his new godlike power, Light sets out to create a world free of criminals, pursued by an enigmatic detective known as L.",
+      "release_date": "2006-10-04"
+    },
+    {
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "slug": "fullmetal-alchemist-brotherhood",
+      "image_url": "https://cdn.myanimelist.net/images/anime/1223/96541.jpg",
+      "genres": "Action,Adventure,Drama,Fantasy",
+      "description": "After a horrific alchemy experiment goes wrong in the Elric household, brothers Edward and Alphonse are left in a catastrophic new reality. Ignoring the alchemical principle banning human transmutation, the boys attempted to bring their recently deceased mother back to life. Instead, they suffered brutal personal loss.",
+      "release_date": "2009-04-05"
+    },
+    {
+      "title": "Steins;Gate",
+      "slug": "steins-gate",
+      "image_url": "https://cdn.myanimelist.net/images/anime/5/73199.jpg",
+      "genres": "Drama,Sci-Fi,Thriller",
+      "description": "A self-proclaimed mad scientist named Rintarou Okabe rents out a room in a rickety old building in Akihabara, where he indulges himself in his hobby of inventing prospective 'future gadgets' with fellow lab members. However, their peace is broken when Okabe discovers that one of his inventions can send emails to the past, altering the flow of history.",
+      "release_date": "2011-04-06"
+    },
+    {
+      "title": "My Hero Academia",
+      "slug": "my-hero-academia",
+      "image_url": "https://cdn.myanimelist.net/images/anime/10/78745.jpg",
+      "genres": "Action,Comedy,School,Shounen",
+      "description": "In a world where most humans possess superpowers called Quirks, Izuku Midoriya dreams of becoming a hero despite being born without any powers. His life changes when he meets All Might, the greatest hero, who chooses him as his successor and shares his Quirk with him.",
+      "release_date": "2016-04-03"
+    },
+    {
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "slug": "demon-slayer",
+      "image_url": "https://cdn.myanimelist.net/images/anime/1286/99889.jpg",
+      "genres": "Action,Adventure,Drama,Supernatural",
+      "description": "Ever since the death of his father, Tanjiro has taken it upon himself to support his family. Although their lives are hardened by tragedy, they've found happiness. But when Tanjiro finds his family slaughtered and the lone survivor transformed into a demon, his life is changed forever.",
+      "release_date": "2019-04-06"
+    },
+    {
+      "title": "One Punch Man",
+      "slug": "one-punch-man",
+      "image_url": "https://cdn.myanimelist.net/images/anime/12/76049.jpg",
+      "genres": "Action,Comedy,Parody,Supernatural",
+      "description": "Saitama is a hero who only became a hero for fun. After three years of special training, though, he's become so strong that he's practically invincible. In fact, he's too strong—even his mightiest opponents are taken out with a single punch, making his fights utterly boring.",
+      "release_date": "2015-10-05"
+    },
+    {
+      "title": "Sword Art Online",
+      "slug": "sword-art-online",
+      "image_url": "https://cdn.myanimelist.net/images/anime/11/39717.jpg",
+      "genres": "Action,Adventure,Fantasy,Romance",
+      "description": "In the year 2022, thousands of players get trapped in a virtual reality MMORPG game. Players discover they cannot log out, and if they die in the game, they die in real life. The protagonist, Kirito, must clear all 100 floors of the game to escape.",
+      "release_date": "2012-07-08"
+    },
+    {
+      "title": "Cowboy Bebop",
+      "slug": "cowboy-bebop",
+      "image_url": "https://cdn.myanimelist.net/images/anime/4/19644.jpg",
+      "genres": "Action,Adventure,Comedy,Drama,Sci-Fi",
+      "description": "In the year 2071, humanity has colonized several planets and moons of the solar system. Amid a rising crime rate, a transport ship crew of bounty hunters, called 'Cowboys', struggles to survive as they chase bounties across the solar system.",
+      "release_date": "1998-04-03"
+    },
+    {
+      "title": "Naruto",
+      "slug": "naruto",
+      "image_url": "https://cdn.myanimelist.net/images/anime/13/17405.jpg",
+      "genres": "Action,Adventure,Comedy,Shounen",
+      "description": "Naruto Uzumaki is a young ninja who seeks recognition from his peers and dreams of becoming the Hokage, the leader of his village. Despite being the host of the Nine-Tailed Fox demon that attacked his village, Naruto works hard to gain the acknowledgment of the villagers.",
+      "release_date": "2002-10-03"
+    }
+  ],
+  "sample_users": [
+    {
+      "username": "demo_user",
+      "email": "demo@example.com",
+      "password": "password123"
+    },
+    {
+      "username": "anime_fan",
+      "email": "fan@example.com",
+      "password": "password123"
+    },
+    {
+      "username": "otaku_master",
+      "email": "otaku@example.com",
+      "password": "password123"
+    }
+  ],
+  "sample_ratings": [
+    {"username": "demo_user", "anime_slug": "attack-on-titan", "rating": 9.5},
+    {"username": "demo_user", "anime_slug": "death-note", "rating": 9.0},
+    {"username": "demo_user", "anime_slug": "steins-gate", "rating": 9.5},
+    {"username": "demo_user", "anime_slug": "my-hero-academia", "rating": 8.0},
+    {"username": "anime_fan", "anime_slug": "attack-on-titan", "rating": 9.0},
+    {"username": "anime_fan", "anime_slug": "demon-slayer", "rating": 9.5},
+    {"username": "anime_fan", "anime_slug": "one-punch-man", "rating": 8.5},
+    {"username": "anime_fan", "anime_slug": "naruto", "rating": 8.0},
+    {"username": "otaku_master", "anime_slug": "fullmetal-alchemist-brotherhood", "rating": 10.0},
+    {"username": "otaku_master", "anime_slug": "steins-gate", "rating": 10.0},
+    {"username": "otaku_master", "anime_slug": "cowboy-bebop", "rating": 9.5},
+    {"username": "otaku_master", "anime_slug": "death-note", "rating": 8.5}
+  ]
+}
